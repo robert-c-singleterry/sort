@@ -12,9 +12,9 @@ Module sort_data_mod
   Type Sort_Data
 !
      Private
-     Integer(KIND=ikind), Private, Allocatable, Dimension(:) :: A_int
-     Real   (KIND=rkind), Private, Allocatable, Dimension(:) :: A_real
-     Character(LEN=:),    Private, Allocatable, Dimension(:) :: A_char
+     Integer(KIND=ikind), Allocatable, Dimension(:) :: A_int
+     Real   (KIND=rkind), Allocatable, Dimension(:) :: A_real
+     Character(LEN=:),    Allocatable, Dimension(:) :: A_char
 !
   Contains
 !
