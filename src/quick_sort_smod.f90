@@ -9,7 +9,7 @@ Contains
 !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 !
   Module Procedure Quick_Sort_Int
-    Integer(KIND=ikind)                              :: iq
+    Integer(KIND=ikind) :: iq
     If ( Size(A) > 1 ) Then
        Call this%Partition  ( A, iq )
        Call this%Quick_Sort ( A(:iq-1) )
