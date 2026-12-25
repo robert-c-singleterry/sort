@@ -41,15 +41,15 @@ Program test
 !
 ! forward sort (low to high)
 !
-  IQS_out = SD%sort_data ( IQS_in )
-  RQS_out = SD%sort_data ( RQS_in )
-  CQS_out = SD%sort_data ( CQS_in )
+  IQS_out = SD%Sort_Data ( IQS_in )
+  RQS_out = SD%Sort_Data ( RQS_in )
+  CQS_out = SD%Sort_Data ( CQS_in )
 !
 ! backward sort (high to low)
 !
-  IQI_out = SD%sort_data ( IQI_in, .true. )
-  RQI_out = SD%sort_data ( RQI_in, .true. )
-  CQI_out = SD%sort_data ( CQI_in, .true. )
+  IQI_out = SD%Sort_Data ( IQI_in, .true. )
+  RQI_out = SD%Sort_Data ( RQI_in, .true. )
+  CQI_out = SD%Sort_Data ( CQI_in, .true. )
 !
 ! Checking each element
 !
@@ -91,15 +91,15 @@ Program test
 !
 ! forward sort (low to high)
 !
-  IQS_out = SD%sort_data ( IQS_in )
-  RQS_out = SD%sort_data ( RQS_in )
-  CQS_out = SD%sort_data ( CQS_in )
+  IQS_out = SD%Sort_Data ( IQS_in )
+  RQS_out = SD%Sort_Data ( RQS_in )
+  CQS_out = SD%Sort_Data ( CQS_in )
 !
 ! backward sort (high to low)
 !
-  IQI_out = SD%sort_data ( IQI_in, .true. )
-  RQI_out = SD%sort_data ( RQI_in, .true. )
-  CQI_out = SD%sort_data ( CQI_in, .true. )
+  IQI_out = SD%Sort_Data ( IQI_in, .true. )
+  RQI_out = SD%Sort_Data ( RQI_in, .true. )
+  CQI_out = SD%Sort_Data ( CQI_in, .true. )
 !
 ! Checking each element
 !
