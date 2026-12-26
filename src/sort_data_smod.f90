@@ -53,7 +53,7 @@ Contains
      End If
 !
      If ( swap ) Then
-        array_out = A(Size(A):1:-1)
+        array_out = A(ubound(A,1):lbound(A,1):-1)
      Else
         array_out = A
      End If
@@ -88,7 +88,7 @@ Contains
      End If
 !
      If ( swap ) Then
-        array_out = A(Size(A):1:-1)
+        array_out = A(ubound(A,1):lbound(A,1):-1)
      Else
         array_out = A
      End If
@@ -123,7 +123,7 @@ Contains
      End If
 !
      If ( swap ) Then
-        array_out = A(Size(A):1:-1)
+        array_out = A(ubound(A,1):lbound(A,1):-1)
      Else
         array_out = A
      End If
